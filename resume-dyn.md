@@ -14,9 +14,6 @@ title: resume
 <a href="{{ prof.url }}">{{ prof.username }}</a>
 {% endfor %}
 
-<i class="fas fa-envelope igreen" aria-hidden="true"></i>
-<a href="mailto:{{ site.data.resume.basics.email }}">{{ site.data.resume.basics.email }}</a>
-
 
 {% capture location %}{{ site.data.resume.basics.location.city }},{{ site.data.resume.basics.location.region }},{{ site.data.resume.basics.location.postalCode }} {{ site.data.resume.basics.location.countryCode }}
 {% endcapture %}

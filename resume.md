@@ -21,8 +21,6 @@ author: Brett Schwarz
 <i class="fas fa-map-marker-alt igreen" aria-hidden="true"></i>
 [Seattle, WA 98006, US](https://www.google.com/maps/@47.5948856,-122.2882991,14z?entry=ttu&g_ep=EgoyMDI1MDMxNi4wIKXMDSoASAFQAw%3D%3D)
 
-<i class="fas fa-envelope igreen" aria-hidden="true"></i>
-[brett.schwarz@gmail.com](mailto:brett.schwarz@gmail.com)
 
 ***
 
